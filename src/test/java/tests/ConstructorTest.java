@@ -1,6 +1,7 @@
 package tests;
 
 import base.BaseTest;
+import io.qameta.allure.Description;
 import io.qameta.allure.junit4.DisplayName;
 import org.junit.Test;
 import pages.HomePage;
@@ -11,6 +12,7 @@ public class ConstructorTest extends BaseTest {
 
     @Test
     @DisplayName("Переход к разделу Соусы")
+    @Description("Проверка перехода к разделу Соусы")
     public void shouldOpenSaucesTab() {
 
         HomePage homePage = new HomePage(driver);
@@ -25,6 +27,7 @@ public class ConstructorTest extends BaseTest {
 
     @Test
     @DisplayName("Переход к разделу Начинки")
+    @Description("Проверка перехода к разделу Начинки")
     public void shouldOpenFillingsTab() {
 
         HomePage homePage = new HomePage(driver);
@@ -39,6 +42,7 @@ public class ConstructorTest extends BaseTest {
 
     @Test
     @DisplayName("Переход к разделу Булки")
+    @Description("Проверка перехода к разделу Булки")
     public void shouldOpenBunsTab() {
 
         HomePage homePage = new HomePage(driver);

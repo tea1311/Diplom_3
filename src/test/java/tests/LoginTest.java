@@ -4,6 +4,7 @@ import api.UserClient;
 import base.BaseTest;
 import data.TestData;
 import data.TestUser;
+import io.qameta.allure.Description;
 import io.qameta.allure.junit4.DisplayName;
 import org.junit.After;
 import org.junit.Before;
@@ -45,6 +46,7 @@ public class LoginTest extends BaseTest {
 
     @Test
     @DisplayName("Вход по кнопке Войти в аккаунт на главной странице")
+    @Description("Проверка входа по кнопке Войти в аккаунт на главной странице")
     public void shouldLoginFromMainPageButton() {
         HomePage homePage = new HomePage(driver);
         LoginPage loginPage = new LoginPage(driver);
@@ -63,6 +65,7 @@ public class LoginTest extends BaseTest {
 
     @Test
     @DisplayName("Вход через кнопку Личный кабинет")
+    @Description("Проверка входа через кнопку Личный кабинет")
     public void shouldLoginFromPersonalAccountButton() {
         HomePage homePage = new HomePage(driver);
         LoginPage loginPage = new LoginPage(driver);
@@ -81,6 +84,7 @@ public class LoginTest extends BaseTest {
 
     @Test
     @DisplayName("Вход через кнопку в форме регистрации")
+    @Description("Проверка входа через кнопку в форме регистрации")
     public void shouldLoginFromRegisterPageLink() {
         HomePage homePage = new HomePage(driver);
         LoginPage loginPage = new LoginPage(driver);
@@ -106,6 +110,7 @@ public class LoginTest extends BaseTest {
 
     @Test
     @DisplayName("Вход через кнопку в форме восстановления пароля")
+    @Description("Проверка входа через кнопку в форме восстановления пароля")
     public void shouldLoginFromForgotPasswordPageLink() {
         HomePage homePage = new HomePage(driver);
         LoginPage loginPage = new LoginPage(driver);

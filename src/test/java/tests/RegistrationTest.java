@@ -4,6 +4,7 @@ import api.UserClient;
 import base.BaseTest;
 import data.TestData;
 import data.TestUser;
+import io.qameta.allure.Description;
 import io.qameta.allure.junit4.DisplayName;
 import org.junit.After;
 import org.junit.Assert;
@@ -27,6 +28,7 @@ public class RegistrationTest extends BaseTest {
 
     @Test
     @DisplayName("Успешная регистрация пользователя")
+    @Description("Проверка успешной регистрации пользователя")
     public void shouldRegisterSuccessfully() {
 
         // создание тестового пользователя
@@ -58,6 +60,7 @@ public class RegistrationTest extends BaseTest {
 
     @Test
     @DisplayName("Ошибка при регистрации с паролем короче 6 символов")
+    @Description("Проверка ошибки при регистрации с паролем короче 6 символов")
     public void shouldErrorForInvalidPassword() {
         // создание тестового пользователя c некорректным паролем
         TestUser user = TestData.generateUserWithInvalidPassword();
